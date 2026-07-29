@@ -1,0 +1,8 @@
+{
+  "name": "WalkieTalkie",
+  "description": "A simple, high-contrast walking navigation assistant designed for seniors.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}

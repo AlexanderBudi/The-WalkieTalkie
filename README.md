@@ -1,2 +1,20 @@
-# The-WalkieTalkie
-The WalkieTalkie is an AI-powered navigation assistant driven by the Google Maps API and Gemini 2.5 Flash. Paired with our custom wearable hardware, the app captures live video frames to deliver highly contextual, audio-guided directions based on real-world landmarks (e.g., "Turn right after the zebra crossing").
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/33677254-b485-485f-b529-e04c7b084c5b
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
